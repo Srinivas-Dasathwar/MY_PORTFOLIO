@@ -1,0 +1,298 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{% static 'css/stylesheet.css' %}">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body>
+    <header class="header">
+        <a style="font-family: Friendly;" , class="logo">Srinivas Dasathwar</a>
+
+        <nav class="navbar">
+            <a href="#home" style="--i:1;" class="active">Home</a>
+            <!-- <a href="#about" style="--i:2;">About</a> -->
+            <a href="#skills" style="--i:4;">Skills</a>
+            <a href="#project" style="--i:4;">Projects</a>
+            <a href="#contact" style="--i:5;">Contact</a>
+
+
+
+        </nav>
+        <!-- Dark/Light Mode Toggle Button -->
+        <!-- <button id="theme-toggle"></button> -->
+    </header>
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Srinivas Dasathwar</h1>
+            <p>I am a recent engineering graduate passionate about technology and learning new skills. I’m eager to
+                start my career, contribute to meaningful projects, and grow professionally.
+            </p>
+            <div class="contact-icons">
+                <a href="https://github.com/Srinivas-Dasathwar" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/dasathwar-srinivas/" target="_blank"><i
+                        class='bx bxl-linkedin'></i></a>
+
+            </div>
+            <a href="https://drive.google.com/file/d/1oM54KT8QC2XcHV6fICyBcssKVWzBHwqP/view?usp=sharing" target="_blank"
+                class="btn-box">Resume</a>
+        </div>
+        </div>
+        <div class="container">
+            <div class="profile-image">
+                <img src="{% static 'images/srinivasbw.png' %}" alt="Srinivas" class="right-image">
+            </div>
+        </div>
+
+
+        </div>
+        <span class="home-imgHover"></span>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="">
+        </div>
+    </section>
+
+
+    <h1 class="sub-title">My <span>Skills</span></h1>
+
+    <section>
+
+        <div class="container1" id="skills">
+
+
+            <h1 class="heading1">Technical Skills</h1>
+
+            <div class="Technical-bars">
+
+                <!-- Python -->
+                <div class="bar">
+                    <div class="info">
+                        <span>Python</span>
+                        <span class="percent">90%</span>
+                    </div>
+
+                    <p class="skill-desc">
+                        Data Types • OOP • Functions • File Handling • Exception Handling • Modules • Packages • NumPy • Django • Flask 
+                    </p>
+
+                    <div class="progress-line python">
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- SQL -->
+                <div class="bar">
+                    <div class="info">
+                        <span>SQL</span>
+                        <span class="percent">85%</span>
+                    </div>
+
+                    <p class="skill-desc">
+                        Joins • Views • Stored Procedures • Triggers • Functions • Constraints • GROUP BY • Subqueries
+                    </p>
+
+                    <div class="progress-line sql">
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- HTML & CSS -->
+                <div class="bar">
+                    <div class="info">
+                        <span>HTML & CSS</span>
+                        <span class="percent">90%</span>
+                    </div>
+
+                    <p class="skill-desc">
+                        HTML5 • CSS3 • Flexbox • Grid • Responsive Design • Animations • Bootstrap
+                    </p>
+
+                    <div class="progress-line htmlcss">
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="bar">
+                    <div class="info">
+                        <span>JavaScript</span>
+                        <span class="percent">75%</span>
+                    </div>
+
+                    <p class="skill-desc">
+                        ES6 • DOM Manipulation • Events • Functions • Objects • Arrays • Fetch API
+                    </p>
+
+                    <div class="progress-line javascript">
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- ML -->
+                <div class="bar">
+                    <div class="info">
+                        <span>Machine Learning & Deep Learning</span>
+                        <span class="percent">85%</span>
+                    </div>
+
+                    <p class="skill-desc">
+                        Scikit-learn • TensorFlow • Keras • CNN • ANN • Regression • Classification • XGBoost • Model
+                        Evaluation
+                    </p>
+
+                    <div class="progress-line mldl">
+                        <span></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+        </div>
+
+
+        <div class="container1">
+            <h1 class="heading1">Professional Skills</h1>
+            <div class="radial-bars">
+
+                <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">90%</div>
+                    <div class="text">Creativity</div>
+                </div>
+
+                <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-2" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">80%</div>
+                    <div class="text">Communication</div>
+                </div>
+
+                <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-3" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">85%</div>
+                    <div class="text">Problem Solving</div>
+                </div>
+
+                <div class="radial-bar">
+                    <svg x="0px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                        <circle class="path path-4" cx="100" cy="100" r="80"></circle>
+                    </svg>
+                    <div class="percentage">85%</div>
+                    <div class="text">Teamwork</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div id="portfolio">
+            <div class="main-text" id="project">
+
+                <h2>Latest <span>Projects</span></h2>
+
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="{% static 'images/Hospital_management_image.jpg' %}" width="200" height="300">
+                        <div class="layer">
+                            <h5>HOSPITAL INFORMATION AND PATIENT MANAGEMENT SYSTEM</h5>
+                            <a href="https://github.com/Srinivas-Dasathwar/Hospital_Information_And_Patient_Management_System" target="_blank"><i
+                                    class='bx bx-link-external' style='color:black'></i></a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="{% static 'images/Iot_Air_Image.png' %}">
+                        <div class="layer">
+                            <h5>IOT-ENABLE-AIR-QUALITY-MONITORING-SYSTEM</h5>
+                            <a href="https://github.com/Srinivas-Dasathwar/IOT-Enabled-Air-Quality-Monitoring-System"
+                                target="_blank"><i class='bx bx-link-external' style='color:black'></i></a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="{% static 'images/fake_news_image.jpg' %}" , class="center">
+                        <div class="layer">
+                            <h5>FAKE NEWS DETECTION</h5>
+                            <a href="https://github.com/Srinivas-Dasathwar/Fake-News-Detection" target="_blank"><i
+                                    class='bx bx-link-external' style='color:black'></i></a>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h2>Contact <span>Me</span></h2>
+            <h4>Let's Work Together</h4>
+            <p>Feel free to reach out if you have any questions or opportunities. I'm always open to connecting and
+                collaborating on interesting projects.</p>
+            <div class="contact-form">
+                <form method="POST" action="{% url 'contact' %}">
+                    {% csrf_token %}
+
+                    <input type="text" name="name" placeholder="Your Name" required>
+
+                    <input type="email" name="email" placeholder="Your Email" required>
+
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+
+                    <button type="submit" class="send">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            <div class="home-sci">
+                <a href="https://www.facebook.com/profile.php?id=61564754608852" style="--i:7;" target="_blank"><i
+                        class='bx bxl-facebook'></i></a>
+                <a href="https://whatsapp.com/channel/0029VaiytU3KAwEcWTMljW0F" style="--i:8;" target="_blank"><i
+                        class='bx bxl-whatsapp'></i></a>
+                <a href="https://www.instagram.com/srinivas_dasathwar/" style="--i:9;" target="_blank"><i
+                        class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+        <div class="container">
+            <div class="profile-image">
+                <img src="{% static 'images/contect_me.webp' %}" alt="Srinivas" class="right-image">
+            </div>
+        </div>
+    </section>
+
+    <div class="last-text">
+        <p>Developed By Srinivas © 2026 </p>
+    </div>
+
+    <a href="#" class="top"><i class='bx bx-up-arrow-alt'></i></a>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
